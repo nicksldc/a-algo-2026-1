@@ -31,3 +31,6 @@ for n in valores_n:
     
     # Exibe o resultado formatado
     print(f"Tempo de execução para n={n}: {tempo_execucao:.7f} segundos")
+
+
+#A análise assintotica do algoritmo recursivo de fatorial demonstra uma complexidade de tempo linear, chamada O(n). Como a função realiza uma operaççao constante a cada chamada recuursiva, sua realação de recorrência é resultado da fórmula Tn = Tn-1 + 1. Ao generalizarmos para 1 = k, e k como o tamanho total da entrada n para encontrar o custo até o caso base, temos a fórmula Tn = Tn-n + n -> Tn= n, o que comprova o que o tempo de execução cresce de junto ao valor de entrada. 
